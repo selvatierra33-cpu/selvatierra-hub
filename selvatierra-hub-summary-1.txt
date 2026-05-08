@@ -1,0 +1,108 @@
+SELVA TIERRA COMMAND HUB — PROJECT KNOWLEDGE SUMMARY
+File: selvatierra-hub.html
+Last updated: May 2026
+
+PURPOSE
+A single-file HTML web app that serves as Roy's operational dashboard for Selva Tierra.
+Open locally in any browser. Do not open in Google Docs or a text editor.
+Claude should reference this summary doc in general conversations.
+Only load or request the full HTML file when actively editing the hub code.
+
+─────────────────────────────────────────
+TABS + WHAT EACH CONTAINS
+─────────────────────────────────────────
+
+1. HOME
+- Stat strip: blog posts live (8), days to CR move, revenue blockers count, current focus
+- Milestone roadmap (5 stages, see below)
+- "Convert Traffic — Do These Now" checklist (active priority)
+- "Build Queue — In Order" checklist (sequenced next steps)
+
+2. CONTENT PLANNER
+- Weekly rhythm: Mon=Product, Tue=Art, Wed=Story, Thu=Educational, Fri=Art/UGC, Sun=Batch day
+- Mixing strategy: interleave narrative arc (Colorado exit → Vietnam → CR arrival) between art and product posts
+- Content inventory: 12 paintings, shirt unboxing, old clothing story, Colorado move, Vietnam visit, CR arrival
+- Suggested next 7 posts pre-mapped to rhythm slots
+
+3. CAPTION GENERATOR (Claude API powered)
+- Post type selector: Art Reveal, Product, Personal Story, Educational, UGC
+- Platform selector: Instagram, TikTok, or Both
+- Fields: subject, story/emotion context, CTA
+- Outputs copy in Selva Tierra brand voice with hashtags
+- Model: claude-sonnet-4-20250514
+
+4. MIDJOURNEY PROMPT BUILDER (Claude API powered)
+- Image upload → extracts dominant colors via canvas API → shows swatches
+- Fields: title/subject, dimensions (auto-converts to --ar), medium, mood
+- Style selector: Interior Design, Studio/Artist, Outdoor/Lifestyle, Gallery Wall
+- Outputs 4 prompts with brand consistency tags, --iw 1.5, --style raw, --no faces
+- Boho-organic aesthetic baked in: rattan, terracotta, tropical plants, golden light
+- Brand color palette referenced in every prompt
+
+5. BLOG KIT
+- 8 posts with status: Posts 1-2 live, Posts 3-4 ready to publish, Posts 5-8 later queue
+- Each post has: title, category, keywords, meta description, full post text, Midjourney prompts
+- Copy buttons for post text and meta
+- Tabbed expand/collapse per post
+
+─────────────────────────────────────────
+CURRENT MILESTONE ROADMAP
+─────────────────────────────────────────
+
+✓ DONE — Foundation
+  8 blog posts staged, About page, samples, Shopify live
+
+→ ACTIVE — Convert Traffic (do before pushing reels hard)
+  1. Email capture — Klaviyo popup, "studio updates + land fund" hook
+  2. Midjourney lifestyle mockups — top 4-5 paintings first
+  3. Internal CTAs in Root blog posts → relevant product pages
+  4. Judge.me reviews app installed
+  5. Third Calendly event — general art inquiry
+
+NEXT — Art Hub Page on Shopify
+  Hub-and-spoke: Tattoo · Portraits · Paintings · Prints
+  Each spoke has Calendly or collection page already
+
+THEN — The Root Landing Page
+  Editorial entry point · email capture · series framing for SEO
+
+LATER — Reels Rhythm + Google Ads Rebuild
+  Consistent weekly content first · fix conversion tracking · $5-10/day · comfort messaging
+
+CR MILESTONE — Institute Vision + Lovable Rebuild
+  Brand depth page · migrate off Shopify paid tier · post-relocation
+
+─────────────────────────────────────────
+KEY DECISIONS LOCKED IN
+─────────────────────────────────────────
+
+- Stay on Shopify now. Lovable rebuild is a CR-milestone project, not current.
+- No Friday discount promos — trains audience to wait for deals.
+- Tattoo and Photography pages stay separate — each is a Linktree destination from physical business cards.
+- Calendly embeds: tattoo=calendly.com/selvatierra33/tattoo-consultation, portraits=calendly.com/selvatierra33/portrait-sessions
+- Email capture hook: "studio updates + land fund progress" — not generic newsletter language
+- Google Ads: fix conversion tracking first, disable URL expansion, start $5-10/day, comfort-first messaging
+- Paintings need lifestyle mockups before traffic is pushed to that collection
+- Institute Vision page is CR milestone — don't rush it now
+
+─────────────────────────────────────────
+BRAND REFERENCE (quick lookup)
+─────────────────────────────────────────
+
+Colors: #EDE9C4 cream · #C0DAC1 sage mint · #6F887A muted teal · #608E81 medium teal
+        #AFB8A4 soft gray · #A35228 terracotta · #DAA547 amber · #111714 dark base
+Fonts: Cormorant Garamond italic (display) · Jost light (body) · DM Mono (UI)
+Voice: Ecological surrealism · sage and grounded · non-preachy · story-first
+       "Like Ra from Law of One — galactic grandfather or Mother Earth"
+Tagline: Stay Wild, Live Free
+Hashtag: #naturesdesign
+Instagram: @selva.tierra / @selvatierra.apparel
+
+─────────────────────────────────────────
+INSTRUCTION FOR CLAUDE
+─────────────────────────────────────────
+
+This summary doc is the reference for all general conversations.
+Do NOT load or request selvatierra-hub.html unless the user is actively editing hub code.
+The full HTML file is large and burns context unnecessarily in non-code sessions.
+Use this doc to answer questions about current priorities, milestone status, brand specs, and hub structure.
